@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="20" fill="#0052cc"/>
+  <g fill="white">
+    <!-- Left document (old) -->
+    <rect x="20" y="25" width="35" height="45" rx="2" fill="white" opacity="0.9"/>
+    <line x1="28" y1="35" x2="47" y2="35" stroke="#0052cc" stroke-width="2"/>
+    <line x1="28" y1="42" x2="47" y2="42" stroke="#0052cc" stroke-width="2"/>
+    <line x1="28" y1="49" x2="40" y2="49" stroke="#0052cc" stroke-width="2"/>
+    
+    <!-- Right document (new) -->
+    <rect x="73" y="25" width="35" height="45" rx="2" fill="white" opacity="0.9"/>
+    <line x1="81" y1="35" x2="100" y2="35" stroke="#0052cc" stroke-width="2"/>
+    <line x1="81" y1="42" x2="100" y2="42" stroke="#0052cc" stroke-width="2"/>
+    <line x1="81" y1="49" x2="100" y2="49" stroke="#0052cc" stroke-width="2"/>
+    
+    <!-- Diff arrows -->
+    <path d="M 55 47 L 65 47 L 60 42 M 65 47 L 60 52" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Plus and minus signs for diff -->
+  <circle cx="35" cy="80" r="8" fill="#ffebe6" stroke="#bf2600" stroke-width="2"/>
+  <line x1="35" y1="76" x2="35" y2="84" stroke="#bf2600" stroke-width="2" stroke-linecap="round"/>
+  
+  <circle cx="93" cy="80" r="8" fill="#e3fcef" stroke="#006644" stroke-width="2"/>
+  <line x1="89" y1="80" x2="97" y2="80" stroke="#006644" stroke-width="2" stroke-linecap="round"/>
+</svg>

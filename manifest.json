@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Description Diff Viewer",
+  "version": "1.0",
+  "description": "Hiển thị sự khác biệt giữa current và previous description trong Jira",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.atlassian.net/*"
+      ],
+      "js": [
+        "diff.min.js",
+        "content-script.js",
+        "diff.js"
+      ],
+      "css": [
+        "diff2html.css",
+        "styles.css"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}
+
